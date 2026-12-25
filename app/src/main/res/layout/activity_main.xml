@@ -54,6 +54,15 @@
         android:textColorHint="#64748B"
         android:textSize="16sp"/>
 
+    <TextView
+        android:id="@+id/forgot"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:gravity="end|center_vertical"
+        android:text="Forgot Password?"
+        android:textColor="@color/primary"
+        android:textSize="14sp"
+        android:layout_marginTop="5dp"/>
     <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/login"
         android:layout_width="match_parent"
@@ -67,6 +76,15 @@
         android:textStyle="bold"
         android:textAllCaps="false"/>
 
+    <TextView
+        android:id="@+id/register"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:gravity="center"
+        android:text="Create New Account"
+        android:textColor="@color/primary"
+        android:textSize="16sp"
+        android:layout_marginTop="15dp"/>
     <TextView
         android:id="@+id/status"
         android:layout_width="match_parent"
